@@ -45,3 +45,4 @@ optional arguments:
 - the llvm-3.9 you can download from http://llvm.org is built using clang, so the `llvm-config` wont give useful compile options
   - using the llvm-3.9 that comes with the distro means it is, I think, built with g++, and so the flags are ok
 - using the fixed version of 0.33.0 and 0.16.0 avoids any bugs from running off bleeding-edge, non-versioned, versions
+- using `pip install ./` for llvmlite avoids having to install `enum34` first, ie it handles the dependencies for you
