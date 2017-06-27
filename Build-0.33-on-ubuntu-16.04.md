@@ -39,3 +39,8 @@ optional arguments:
                code in output
   -d, --debug  Print extra debug information
 ```
+
+## Key design points in the above script
+
+- the llvm-3.9 you can download from http://llvm.org is built using clang, so the `llvm-config` wont give useful compile options
+- using the llvm-3.9 that comes with the distro means it is, I think, built with g++, and so the flags are ok
