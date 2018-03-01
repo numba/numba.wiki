@@ -11,3 +11,6 @@ Numba Weekly Meeting Minutes
 * [2018-02-08](Minutes_2018_02_08)
 * [2018-02-15](Minutes_2018_02_15)
 * [2018-02-22](Minutes_2018_02_22)
+
+2018 - March
+* [2018-03-01](Minutes_2018_03_01)
