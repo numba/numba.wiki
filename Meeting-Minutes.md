@@ -27,4 +27,5 @@ Numba Weekly Meeting Minutes
 * [2018-05-03](Minutes_2018_05_03)
 * [2018-05-10](Minutes_2018_05_10)
 * [2018-05-17](Minutes_2018_05_17)
+* [2018-05-31](Minutes_2018_05_31)
 
