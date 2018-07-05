@@ -32,3 +32,6 @@ Numba Weekly Meeting Minutes
 2018 - June
 * [2018-06-28](Minutes_2018_06_28)
 
+2018 - July
+* [2018-07-05](Minutes_2018_07_05)
+
