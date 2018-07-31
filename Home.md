@@ -1,4 +1,4 @@
-Note that hte offiically supported methotology is to use `conda`, and then none of the following is required.
+Note that the officially supported methodology is to use `conda`, and then none of the following is required.
 
 ## Building
 
