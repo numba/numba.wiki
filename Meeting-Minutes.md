@@ -42,3 +42,4 @@ Numba Weekly Meeting Minutes
 * [2018-08-09](Minutes_2018_08_09)
 * [2018-08-16](Minutes_2018_08_16)
 * [2018-08-23](Minutes_2018_08_23)
+* [2018-08-30](Minutes_2018_08_30)
