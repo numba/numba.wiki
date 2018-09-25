@@ -47,3 +47,4 @@ Numba Weekly Meeting Minutes
 2018 - September
 * [2018-09-11](Minutes_2018_09_11)
 * [2018-09-18](Minutes_2018_09_18)
+* [2018-09-25](Minutes_2018_09_25)
