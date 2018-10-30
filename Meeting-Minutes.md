@@ -51,4 +51,5 @@ Numba Weekly Meeting Minutes
 
 2018 - October
 * [2018-10-02](Minutes_2018_10_02)
+* [2018-10-30](Minutes_2018_10_30)
 
