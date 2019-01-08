@@ -62,3 +62,4 @@ Numba Weekly Meeting Minutes
 2018 - December
 * [2018-12-04](Minutes_2018_12_04)
 * [2018-12-11](Minutes_2018_12_11)
+* [2018-12-18](Minutes_2018_12_18)
