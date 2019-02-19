@@ -2,6 +2,7 @@ Numba Weekly Meeting Minutes
 
 2019 - February
 ---------------
+* [2019-02-12](Minutes_2019_02_12)
 * [2019-02-04](Minutes_2019_02_04)
 
 2019 - January
