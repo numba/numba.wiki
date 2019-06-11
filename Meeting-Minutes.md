@@ -3,6 +3,7 @@ Numba Weekly Meeting Minutes
 2019 - June
 -----------
 
+* [2019-06-11]
 * [2019-06-04](Minutes_2019_06_04)
 
 
