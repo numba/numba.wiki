@@ -1,5 +1,10 @@
 Numba Weekly Meeting Minutes
 
+2019 - Oct
+----------
+* [2019-10-08](Minutes_2019_10_08)
+* [2019-10-01](Minutes_2019_10_01)
+
 
 2019 - Sept
 -----------
