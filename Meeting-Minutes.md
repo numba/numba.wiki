@@ -2,7 +2,7 @@ Numba Weekly Meeting Minutes
 
 2019 - Aug
 ----------
-* [2019-08-13]
+* [2019-08-13](Minutes_2019_08_13)
 * [2019-08-08](Minutes_2019_08_08)
 
 2019 - July
