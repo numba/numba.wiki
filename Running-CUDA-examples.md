@@ -1,6 +1,6 @@
-# running CUDA examples
+# Running CUDA examples
 
-Note that hte offiically supported method is to use `conda`, and the following is then not required.
+Note that the officially supported method is to use `conda`, and the following is then not required.
 
 ## On Ubuntu 16.04
 
