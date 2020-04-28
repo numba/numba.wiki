@@ -37,3 +37,7 @@ Gitter:
 
 - Generally try and respond to questions on Gitter in an appropriate timeframe.
 - Feel free to ask other people / defer questions.
+
+Wiki:
+
+- The Czar is responsible for uploading the meeting notes on a Tuesday after the core-developer meeting to this wiki
