@@ -1,5 +1,9 @@
 Numba Weekly Meeting Minutes
 
+2020 - June
+----------
+* [2020-06-02](Minutes_2020_06_02)
+
 2020 - May
 ----------
 * [2020-05-26](Minutes_2020_05_26)
