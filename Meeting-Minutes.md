@@ -3,6 +3,7 @@ Numba Weekly Meeting Minutes
 2020 - September
 ----------------
 
+* [2020-09-29](Minutes_2020_09_29)
 * [2020-09-22](Minutes_2020_09_22)
 * [2020-09-15](Minutes_2020_09_15)
 * [2020-09-08 public meeting](Minutes_2020_09_08)
