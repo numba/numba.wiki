@@ -1,5 +1,10 @@
 Numba Weekly Meeting Minutes
 
+2020 - November
+---------------
+* [2020-11-03](Minutes_2020_11_03)
+
+
 2020 - October
 ----------------
 * [2020-10-27](Minutes_2020_10_27)
