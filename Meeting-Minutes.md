@@ -2,6 +2,7 @@ Numba Weekly Meeting Minutes
 
 2020 - December
 ---------------
+* [2020-12-08 public meeting](Minutes_2020_12_08)
 * [2020-12-01](Minutes_2020_12_01)
 
 2020 - November
