@@ -3,7 +3,7 @@ Numba Weekly Meeting Minutes
 2021 - January
 --------------
 
-Note: all meetings now public meetings
+Note: all meetings are now public meetings
 
 * [2021-01-05](Minutes_2021_01_05)
 
