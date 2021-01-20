@@ -5,6 +5,7 @@ Numba Weekly Meeting Minutes
 
 Note: all meetings are now public meetings
 
+* [2021-01-19](Minutes_2021_01_19)
 * [2021-01-12](Minutes_2021_01_12)
 * [2021-01-05](Minutes_2021_01_05)
 
