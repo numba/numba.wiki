@@ -1,5 +1,11 @@
 Numba Weekly Meeting Minutes
 
+2021 - February
+---------------
+
+* [2021-02-02](Minutes_2021_02_02)
+
+
 2021 - January
 --------------
 
