@@ -7,4 +7,4 @@
 
 ***
 ### Miscellaneous
-[Numba FPOC cheatsheet](https://github.com/numba/numba/wiki/Numba-Czar-Cheatsheet)
+[Numba FPOC cheatsheet](https://github.com/numba/numba/wiki/Numba-FPOC-Cheatsheet)
