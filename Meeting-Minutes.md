@@ -3,6 +3,7 @@ Numba Weekly Meeting Minutes
 2021 - September
 ----------------
 
+* [2021-09-14](Minutes_2021_09_14)
 * [2021-09-07](Minutes_2021_09_07)
 
 2021 - August
