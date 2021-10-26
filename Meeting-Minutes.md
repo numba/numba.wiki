@@ -3,6 +3,7 @@ Numba Weekly Meeting Minutes
 2021 - October
 --------------
 
+* [2021-10-26](Minutes_2021_10_26)
 * [2021-10-19](Minutes_2021_10_19)
 * [2021-10-12](Minutes_2021_10_12)
 * [2021-10-05](Minutes_2021_10_05)
