@@ -3,6 +3,7 @@ Numba Weekly Meeting Minutes
 2021 - December
 ---------------
 
+* [2021-12-14](Minutes_2021_12_14)
 * [2021-12-07](Minutes_2021_12_07)
 
 2021 - November
