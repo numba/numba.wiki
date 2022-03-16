@@ -4,6 +4,7 @@ Numba Weekly Meeting Minutes
 ------------
 
 * [2022-03-15](Minutes_2022_03_15)
+* [2022-03-08](Minutes_2022_03_08)
 * [2022-03-01](Minutes_2022_03_01)
 
 2022 - February
