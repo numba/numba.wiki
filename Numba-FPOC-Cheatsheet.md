@@ -27,7 +27,7 @@ Conditions for buildfarm checks (adding label "Pending BuildFarm"):
 
 Handover:
 
-- Monday afternoons about same time as Numba meeting.
+- Tue during Numba triage meeting.
 - Comment on issues that are:
     - High risk / uncertainty
     - Stuck
