@@ -1,4 +1,4 @@
-This is the Numba first port of call (Czar) duty cheatsheet. It outlines the things to be aware about when on Czar duty. This duty rotates weekly, change over is Monday (see Handover section).
+This is the Numba first port of call (Czar) duty cheatsheet. It outlines the things to be aware about when on Czar duty. This duty rotates weekly, change over is Tuesday (see Handover section).
 
 For new issues and pull-requests:
 - Label each new issue with the most suitable label or labels.
@@ -27,7 +27,7 @@ Conditions for buildfarm checks (adding label "Pending BuildFarm"):
 
 Handover:
 
-- Tue during Numba triage meeting.
+- Tuesday during Numba triage meeting.
 - Comment on issues that are:
     - High risk / uncertainty
     - Stuck
