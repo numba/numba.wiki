@@ -1,5 +1,12 @@
 Numba Weekly Meeting Minutes
 
+2022 - August
+-------------
+
+
+* [2022-08-02](Minutes_2022_08_02)
+
+
 2022 - July
 -----------
 
