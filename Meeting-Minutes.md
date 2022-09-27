@@ -4,6 +4,7 @@ Numba Weekly Meeting Minutes
 2022 - September
 ----------------
 
+* [2022-09-27](Minutes_2022_09_27)
 * [2022-09-20](Minutes_2022_09_20)
 * [2022-09-13](Minutes_2022_09_13)
 * [2022-09-06](Minutes_2022_09_06)
