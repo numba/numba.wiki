@@ -4,6 +4,7 @@ Numba Weekly Meeting Minutes
 2022 - October
 --------------
 
+* [2022-10-25](Minutes_2022_10_25)
 * [2022-10-18](Minutes_2022_10_18)
 * [2022-10-11](Minutes_2022_10_11)
 * [2022-10-04](Minutes_2022_10_04)
