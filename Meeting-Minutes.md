@@ -1,5 +1,9 @@
 Numba Weekly Meeting Minutes
 
+2022 - November
+---------------
+
+* [2022-11-01](Minutes_2022_11_01)
 
 2022 - October
 --------------
