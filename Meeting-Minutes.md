@@ -3,7 +3,8 @@ Numba Weekly Meeting Minutes
 2023 - January
 --------------
 
-* [2022-01-10](Minutes_2023_01_10)
+* [2023-01-10](Minutes_2023_01_10)
+* [2023-01-17](Minutes_2023_01_17)
 
 2022 - December
 ---------------
