@@ -7,7 +7,7 @@
 
 ***
 
-Design notes
+### Design notes
 
 New IR and typesytem
 - [NIL Design Notes](https://hackmd.io/QegHBwoFQpuvtx2R5uFjhQ)
