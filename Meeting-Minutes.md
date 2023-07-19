@@ -3,6 +3,7 @@ Numba Weekly Meeting Minutes
 2023 - July
 -----------
 
+* [2023-07-18](Minutes_2023_07_18)
 * [2023-07-11](Minutes_2023_07_11)
 * [2023-07-04](Minutes_2023_07_04)
 
