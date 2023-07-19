@@ -6,6 +6,13 @@
 
 
 ***
+
+Design notes
+
+New IR and typesytem
+- [NIL Design Notes](https://hackmd.io/QegHBwoFQpuvtx2R5uFjhQ)
+
+***
 ### Miscellaneous
 
 [Numba FPOC cheatsheet](https://github.com/numba/numba/wiki/Numba-FPOC-Cheatsheet)
