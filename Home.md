@@ -9,6 +9,9 @@
 
 ### Design notes
 
+RVSDG
+- [RVSDG Notes](https://hackmd.io/vk0syVBzQD2gR-CH_J8wmQ)
+
 New IR and typesytem
 - [NIL Design Notes](https://hackmd.io/QegHBwoFQpuvtx2R5uFjhQ)
 
