@@ -20,4 +20,6 @@ New IR and typesytem
 
 [Numba FPOC cheatsheet](https://github.com/numba/numba/wiki/Numba-FPOC-Cheatsheet)
 
+[Release Manager (RM) Role description](https://github.com/numba/numba/wiki/Release-Manager-(RM)-Role-Description)
+
 [Frozen copy of the Numba Vision Discusssion from Febuary March 2022](https://github.com/numba/numba/wiki/Numba-Vision-Discussion)
