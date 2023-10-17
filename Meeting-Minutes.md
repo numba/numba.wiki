@@ -3,6 +3,7 @@ Numba Weekly Meeting Minutes
 2023 - Oktober
 --------------
 
+* [2023-10-17](Minutes_2023_10_17)
 * [2023-10-10](Minutes_2023_10_10)
 * [2023-10-03](Minutes_2023_10_03)
 
