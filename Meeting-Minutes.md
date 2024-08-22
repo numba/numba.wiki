@@ -3,6 +3,7 @@ Numba Weekly Meeting Minutes
 2024 August
 -----------
 
+* [2024-08-20](Minutes_2024_08_20)
 * [2024-08-13](Minutes_2024_08_13)
 * [2024-08-06](Minutes_2024_08_06)
 
