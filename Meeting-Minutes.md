@@ -1,5 +1,9 @@
 Numba Weekly Meeting Minutes
 
+As of October 2024, the meeting notes are available via HackMD:
+
+https://hackmd.io/team/numba-dev?nav=overview&tags=%5B%22meeting_notes%22%5D&tagtree-filter=true
+
 2024 October
 ------------
 
