@@ -1,6 +1,9 @@
 # Welcome to the Numba wiki.
 
 ***
+### Numba development process
+
+***
 ### Numba user/external pages
 [Numba Weekly Meeting Minutes](https://github.com/numba/numba/wiki/Meeting-Minutes)
 
