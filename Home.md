@@ -3,6 +3,8 @@
 ***
 ### Numba development process
 
+[Numba Maintenance](https://github.com/numba/numba/wiki/Numba-Maintainance)
+
 ***
 ### Numba user/external pages
 [Numba Weekly Meeting Minutes](https://github.com/numba/numba/wiki/Meeting-Minutes)
