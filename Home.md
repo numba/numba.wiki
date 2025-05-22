@@ -4,6 +4,7 @@
 ### Numba development process
 
 [Numba Maintenance](https://github.com/numba/numba/wiki/Numba-Maintainance)
+
 [Numba CI - GitHub Actions](https://github.com/numba/numba/wiki/Numba-CI-GitHub-Actions-Workflow-guide)
 
 ***
