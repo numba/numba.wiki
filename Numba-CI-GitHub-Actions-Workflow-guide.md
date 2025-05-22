@@ -304,3 +304,19 @@ docker run --rm -v ${{ github.workspace }}:/io quay.io/pypa/manylinux2014_x86_64
            /io/buildscripts/github/build_wheel_linux.sh ...
 ```
 
+## Tooling and Dependencies
+
+### Current Tools
+
+* **Renovate** - Automated dependency management for pinning GitHub Actions versions
+  - Keeps workflow actions up-to-date with security patches
+  - Automatically creates pull requests for action updates
+
+### Under Consideration
+
+* **delocate** - macOS wheel patching tool
+  - Alternative to current `patch_wheel_dylib.py` script
+
+* **cibuildwheel** - Cross-platform wheel building
+  - Standardized approach to building wheels across multiple platforms
+  - Could potentially replace current Docker-based manylinux approach
