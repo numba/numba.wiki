@@ -1,6 +1,6 @@
 # How to Use Numba's Github Action workflows
 
-This document explains the structure and execution flow of GitHub Actions (GHA) workflows used to build and test the Numba conda packages across major platforms. It serves as documentation for contributors and maintainers.
+This document explains the structure and execution flow of GitHub Actions (GHA) workflows used to build and test the Numba conda packages and wheels across major platforms. It serves as documentation for contributors and maintainers.
 
 ## Prerequisites
 
@@ -111,6 +111,34 @@ Each conda package builder workflow has three major job types:
   - Tests the built package under miniconda env, with conda build –test.
   - Validates both the build process and runtime functionality.
   - Ensures compatibility across the NumPy version spectrum.
+
+## Numba wheel builder workflows
+
+Numba wheel building workflows create Python wheel distributions (bdist) and source distributions (sdist) for PyPI publishing:
+
+* [**numba_linux-64_wheel_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_linux-64_wheel_builder.yml)
+* [**numba_linux-arm64_wheel_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_linux-arm64_wheel_builder.yml)
+* [**numba_osx-64_wheel_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_osx-64_wheel_builder.yml)
+* [**numba_osx-arm64_wheel_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_osx-arm64_wheel_builder.yml)
+* [**numba_win-64_whl_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_win-64_whl_builder.yml)
+
+Each wheel builder workflow has three major job types:
+
+* **load-matrix**: 
+  - Parses wheel build matrices from [workflow_matrix.json](https://github.com/numba/numba/blob/50a018905a7f120a037ea2129d643dfe10a4b595/.github/workflows/workflow_matrix.json).
+  - Outputs JSON configurations for wheel building jobs.
+
+* **\*-build**: 
+  - Builds Python wheels for each Python/NumPy version combination
+  - **Linux platforms**: Uses manylinux Docker containers for compatibility
+  - **macOS platforms**: Uses native runners with SDK setup and dylib patching
+  - Creates artifacts with platform and Python version-specific names
+    (eg. numba-linux-64-py3.10-np1.26)
+  - Builds source distribution (sdist) once per workflow (Python 3.10)
+
+* **\*-test**: 
+  - Runs the Numba test suite to ensure wheel integrity
+  - Verifies proper library linking and dependencies
 
 ## Common Workflow file structure
 
