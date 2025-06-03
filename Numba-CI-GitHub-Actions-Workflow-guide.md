@@ -262,7 +262,8 @@ conda build ... \
 --variants '{"CONDA_BUILD_SYSROOT": "/opt/MacOSX10.10.sdk"}' \
 ...
 ```
-**SDK download logic is kept here:** [numba/buildscripts/github/setup_platform.sh](https://github.com/numba/numba/blob/main/buildscripts/github/setup_platform.sh)
+older compatible sdk download logic is kept here: [numba/buildscripts/github/setup_platform.sh](https://github.com/numba/numba/blob/main/buildscripts/github/setup_platform.sh)
+
 
 #### Linux (linux-64 and linux-arm64)
 **Issue:** Silent failures in tests difficult to debug  
