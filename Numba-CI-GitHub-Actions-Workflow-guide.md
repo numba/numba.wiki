@@ -249,14 +249,20 @@ The workflows can use llvmlite (a critical dependency) from two sources:
 
 The following are common issues encountered when working with Numba's GitHub Action workflows and their solutions:
 #### macOS (osx-64)
-**Issue:** Newer toolchain on GHA runners incompatible with conda build (errors with "unsupported tapi file type")  
+**Issue:** Newer toolchain on GHA runners incompatible with conda build. You might see this error when using conda build on osx-64 systems with newer toolchains-
+```
+ld: unsupported tapi file type '!tapi-tbd' in YAML file '/Applications/Xcode_15.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/libSystem.tbd' for architecture x86_64
+    clang-14: error: linker command failed with exit code 1 (use -v to see invocation)
+    ninja: build stopped: subcommand failed.
+```
+  
 **Solution:** Download and use older SDK (MacOSX10.10) with passing `CONDA_BUILD_SYSROOT` as variant to conda build:
 ```bash
 conda build ... \
 --variants '{"CONDA_BUILD_SYSROOT": "/opt/MacOSX10.10.sdk"}' \
 ...
 ```
-**Implementation:** [numba/buildscripts/github/setup_platform.sh](https://github.com/numba/numba/blob/main/buildscripts/github/setup_platform.sh)
+**SDK download logic is kept here:** [numba/buildscripts/github/setup_platform.sh](https://github.com/numba/numba/blob/main/buildscripts/github/setup_platform.sh)
 
 #### Linux (linux-64 and linux-arm64)
 **Issue:** Silent failures in tests difficult to debug  
