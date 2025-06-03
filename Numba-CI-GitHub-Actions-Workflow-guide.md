@@ -319,6 +319,11 @@ docker run --rm -v ${{ github.workspace }}:/io quay.io/pypa/manylinux2014_x86_64
   - Keeps workflow actions up-to-date with security patches
   - Automatically creates pull requests for action updates
 
+### Work in Progress
+  - Add trigger based on label - "gha_build_and_test" or similar. This would allow contributors to run conda package build and test when PR is ready for review.
+  - Consolidate workflows (currently platform-specific) to conda and wheel builders. This helps kick off one workflow run and monitor one place for all platforms.
+  - Abstract out GHA practices and common platform-specific (repo-agnostic) logic needed to be maintained at one place - numba/numba-gha. This would help version control, track changes and broadcast GHA related changes are made across workflows on multiple project repos. 
+
 ### Under Consideration
 
 * **delocate** - macOS wheel patching tool
