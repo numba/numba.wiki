@@ -98,7 +98,8 @@ Numba uses separate workflow files for each supported platform:
 Each conda package builder workflow has three major job types:
 
 * **load-matrix**: 
-  - Parses build and test matrices from [workflow_matrix.json](https://github.com/numba/numba/blob/50a018905a7f120a037ea2129d643dfe10a4b595/.github/workflows/workflow_matrix.json).
+  - Parses build and test matrices from [conda_workflow_matrix.json] (https://github.com/numba/numba/blob/main/.github/workflows/conda_workflow_matrix.json) or 
+[wheel_workflow_matrix.json](https://github.com/numba/numba/blob/main/.github/workflows/wheel_workflow_matrix.json).
   - Outputs JSON configurations for subsequent jobs.
 
 * **\*-build-conda**: 
@@ -125,7 +126,7 @@ Numba wheel building workflows create Python wheel distributions (bdist) and sou
 Each wheel builder workflow has three major job types:
 
 * **load-matrix**: 
-  - Parses wheel build matrices from [workflow_matrix.json](https://github.com/numba/numba/blob/50a018905a7f120a037ea2129d643dfe10a4b595/.github/workflows/workflow_matrix.json).
+  - Parses wheel build matrices from [wheel_workflow_matrix.json](https://github.com/numba/numba/blob/main/.github/workflows/wheel_workflow_matrix.json).
   - Outputs JSON configurations for wheel building jobs.
 
 * **\*-build**: 
