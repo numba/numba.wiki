@@ -93,7 +93,7 @@ Numba uses separate workflow files for each supported platform:
 * [**numba_linux-arm64_conda_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_linux-arm64_conda_builder.yml)
 * [**numba_osx-64_conda_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_osx-64_conda_builder.yml)
 * [**numba_osx-arm64_conda_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_osx-arm64_conda_builder.yml)
-* [**numba_win-64_conda_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_win-64_builder.yml)
+* [**numba_win-64_conda_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_win-64_conda_builder.yml)
 
 Each conda package builder workflow has three major job types:
 
@@ -121,7 +121,7 @@ Numba wheel building workflows create Python wheel distributions (bdist) and sou
 * [**numba_linux-arm64_wheel_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_linux-arm64_wheel_builder.yml)
 * [**numba_osx-64_wheel_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_osx-64_wheel_builder.yml)
 * [**numba_osx-arm64_wheel_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_osx-arm64_wheel_builder.yml)
-* [**numba_win-64_wheel_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_win-64_whl_builder.yml)
+* [**numba_win-64_wheel_builder.yml**](https://github.com/numba/numba/blob/main/.github/workflows/numba_win-64_wheel_builder.yml)
 
 Each wheel builder workflow has three major job types:
 
