@@ -332,4 +332,3 @@ docker run --rm -v ${{ github.workspace }}:/io quay.io/pypa/manylinux2014_x86_64
 
 * **cibuildwheel** - Cross-platform wheel building
   - Standardized approach to building wheels across multiple platforms
-  - Could potentially replace current Docker-based manylinux approach
